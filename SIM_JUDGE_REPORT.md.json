@@ -1,0 +1,367 @@
+{
+ "slug": "u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91",
+ "provider": "deepseek",
+ "model": "deepseek/deepseek-v4.1-flash:free",
+ "verdict": "WORTH SUBMIT",
+ "win_rate": 1.0,
+ "n_calls": 8,
+ "total_tokens": 24845,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "NEW",
+      "margin": 3,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is clearly a cat's 1-star verdict on the WFH setup, while B is more about a coffee/keyboard incident."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A's video-call tail interruption is a sharper, more vivid comic image than B's coffee blame."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A uses lap, tail, screen, and being ignored in a distinctly cat voice; B is less WFH-cat specific."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both name concrete office items: A has video calls/screen, B has keyboard/laptop."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A's opening and closing are tighter, with the final apology line landing the cat grievance."
+       }
+      ],
+      "reason": "A wins because it is unmistakably a cat's 1-star verdict on the owner's WFH setup, with a clearer cat voice and sharper comic landing; B is funny but centers on a coffee incident rather than the setup.",
+      "tokens": 4899
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 3,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is unmistakably the cat's one-star verdict on the owner's WFH setup, while A is more an incident about coffee and a laptop."
+       },
+       {
+        "criterion": 2,
+        "winner": "tie",
+        "note": "Both have a real comic premise and land a funny twist on first read."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B uses stronger cat-specific markers like zero laps, tail, screen, and being ignored."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B names video calls and the screen in a clearly home-office context; A names keyboard and laptop."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A is slightly tighter and its closing line lands the absurd grudge more sharply."
+       }
+      ],
+      "reason": "B wins because it is clearly a cat's verdict on the owner's WFH setup, with sharper cat voice and concrete video-call details; A is funny and tight but less clearly about the setup.",
+      "tokens": 3233
+     }
+    ],
+    "avg_margin": 3.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 8132
+   }
+  ],
+  [
+   "REF-Housecat-#1",
+   {
+    "x": "NEW",
+    "y": "REF-Housecat-#1",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-Housecat-#1"
+      ],
+      "winner": "NEW",
+      "margin": 3,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is explicitly a one-star cat review of the WFH setup; B is a cat monologue rather than a review verdict."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A's video-call tail reveal and misplaced apology land immediately; B is inventive but more convoluted."
+       },
+       {
+        "criterion": 3,
+        "winner": "tie",
+        "note": "Both have clear cat signals: A has laps/tail/being ignored, B has meows/keyboard/being ignored."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "A names video calls and B names keyboard, but neither adds chair or desk."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A's 'One star' opening and final apology line are tighter and land the joke better."
+       }
+      ],
+      "reason": "A wins the top criterion because it is unmistakably a cat's one-star verdict on the owner's WFH setup, and its sharper construction makes the joke land better than B's more elaborate monologue.",
+      "tokens": 3269
+     },
+     {
+      "order": [
+       "REF-Housecat-#1",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 4,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is explicitly a one-star cat verdict on the owner's WFH setup, while A is a poetic complaint rather than a clear review."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B's video-call tail reveal is an immediate, concrete comic idea; A is clever but less instantly funny."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B clearly uses cat concerns like laps, tail, and being ignored, while A's cat voice is more abstract."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both name concrete home-office details: A has keyboard and headphones, B has video calls and screen."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B opens sharply with One star and lands the final apology joke; A is more convoluted."
+       }
+      ],
+      "reason": "B wins first on criterion 1 because it is unmistakably a cat's one-star review of the owner's WFH setup, with a clear complaint and verdict; its sharper comic framing also beats A's more abstract phrasing.",
+      "tokens": 3278
+     }
+    ],
+    "avg_margin": 3.5,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 6547
+   }
+  ],
+  [
+   "REF-CatHotel-Scene-Twist",
+   {
+    "x": "NEW",
+    "y": "REF-CatHotel-Scene-Twist",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-CatHotel-Scene-Twist"
+      ],
+      "winner": "NEW",
+      "margin": 4,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is a clear one-star cat review of the owner's WFH setup, while B is an absurd penthouse/hotel scenario."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A's video-call interruption is a real comic idea and lands immediately; B is funny but more random."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A uses unmistakable cat details like laps and tail, while B's cat voice is less clear."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A names video calls and screen; B names no home-office objects."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A's opening is sharp and its final line lands the joke cleanly."
+       }
+      ],
+      "reason": "A directly delivers a cat's verdict on the owner's WFH setup with concrete video-call details and a clear feline grievance; B is amusing but not a WFH cat review.",
+      "tokens": 1819
+     },
+     {
+      "order": [
+       "REF-CatHotel-Scene-Twist",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 4,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is explicitly a cat's one-star verdict on the owner's WFH video-call setup; A is an absurd concierge/vacuum anecdote with no WFH setup."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B's screen-crossing tail incident is a concrete comic scene; A is funny but more surreal than a real WFH cat complaint."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B clearly voices a cat's lap deprivation and ignored grievance; A's cat voice is less tied to home-office life."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B names video calls and a screen; A names no home-office objects."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B's opener and closing punchline are tight and land the cat's grievance; A is sharp but less disciplined toward the setup."
+       }
+      ],
+      "reason": "B wins the first criterion decisively: it is a clear cat's one-star review of the owner's WFH setup, while A never addresses that setup. B also has the clearer cat voice and concrete home-office details.",
+      "tokens": 2917
+     }
+    ],
+    "avg_margin": 4.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 4736
+   }
+  ],
+  [
+   "REF-LastWords-Prev-#1",
+   {
+    "x": "NEW",
+    "y": "REF-LastWords-Prev-#1",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-LastWords-Prev-#1"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is a clear one-star cat review of the owner's WFH setup; B is not about a cat or WFH."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A's video-call tail incident and indignant apology punchline are funnier and more immediate than B's phone/date reveal."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A has an unmistakable cat voice with laps, screen, tail, and being wronged; B has no cat voice."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A names concrete WFH details like video calls and screen; B names none."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A's 'One star' opener and 'not me' closer are sharp and land the joke; B is clever but less clear."
+       }
+      ],
+      "reason": "A wins on the first and most important criterion: it is explicitly a cat's one-star verdict on the owner's WFH setup, while B is an unrelated phone/date joke. A also has clearer cat voice and concrete WFH details.",
+      "tokens": 3715
+     },
+     {
+      "order": [
+       "REF-LastWords-Prev-#1",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is clearly a cat's one-star verdict on the owner's WFH setup, while A is unrelated."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B has a real comic premise and lands the joke; A is a compressed non-cat joke."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B speaks unmistakably as a cat with laps, screen crossing, and being ignored."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B names concrete home-office details like video calls, screen, and colleagues."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B opens sharply with 'One star' and closes on the cat's grievance."
+       }
+      ],
+      "reason": "Criterion 1 decides it: B is a clear cat-authored review of the WFH setup, while A is not a cat review at all. B also wins the later criteria with sharper cat voice, concrete details, and a better landing joke.",
+      "tokens": 1715
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 5430
+   }
+  ]
+ ]
+}
